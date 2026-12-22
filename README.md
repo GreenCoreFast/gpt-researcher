@@ -62,3 +62,4 @@ Set the citation format and default search depth in Preferences on day one, befo
 Gpt Researcher is a standalone Windows application. Windows, OpenAI, and any cited third-party services are trademarks of their respective owners and are not affiliated with this project.
 
 <!-- m:137eef72f9 -->
+
